@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Registro </title>
+    <link rel="stylesheet" href="/css/style4.css">
+</head>
+<body>
+
+    <header>
+    <div class="logo">
+        <a href="/index.html" class="logo-link">
+            <img src="/img/ESTACIONAMENTO.png" alt="Logo Estacione Aqui">
+            <h2>ESTACIONE<br>AQUI</h2>
+        </a>
+    </div>
+    
+        <nav>
+            <a href="./index.html">Cadastre-se</a>
+            <a href="./registro.html">Registros</a>
+            <a href="./vagas.html">Vagas</a>
+            <a href="./gerente.html"> Gerente </a>
+            <a href="./index.html" class="login-btn">Entrar</a>
+        </nav>
+    </header>
+
+<main>
+
+    <section class="container">
+
+        <div class="titulo">
+            REGISTRAR ENTRADA
+        </div>
+
+        <div class="card">
+
+            <label>CPF</label>
+            <input type="text">
+
+            <label>PLACA</label>
+            <input type="text">
+
+            <label>HORÁRIO DE ENTRADA</label>
+            <input type="time">
+
+            <button>Registrar</button>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <div class="titulo">
+            REGISTRAR SAÍDA
+        </div>
+
+        <div class="card">
+
+            <label>CPF</label>
+            <input type="text">
+
+            <label>PLACA</label>
+            <input type="text">
+
+            <label>HORÁRIO DE SAÍDA</label>
+            <input type="time">
+
+            <button>Registrar</button>
+
+        </div>
+
+    </section>
+
+    <section class="container">
+
+        <div class="titulo">
+            PAGAMENTO
+        </div>
+
+        <div class="card">
+
+            <label>VALOR TOTAL</label>
+            <input type="text" readonly>
+
+            <div class="pagamento-opcao">
+                <input type="radio" name="pagamento">
+                Dinheiro
+            </div>
+
+            <div class="pagamento-opcao">
+                <input type="radio" name="pagamento">
+                Cartão de Crédito/Débito
+            </div>
+
+            <div class="pagamento-opcao">
+                <input type="radio" name="pagamento">
+                PIX
+            </div>
+
+            <button>Finalizar Pagamento</button>
+
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
